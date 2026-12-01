@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-01",
+  "date": "2026-12-01",
+  "slug": "blog/online-order-never-arrived",
+  "type": "post",
+  "title": "Online Order Never Arrived? Your Rights in UK, US, EU",
+  "description": "Online order never arrived? Learn the delivery deadlines and refund rights in the UK, US and EU, how to chase the seller, and when to dispute the payment.",
+  "h1": "Your online order never arrived: what the law says in the UK, US and EU",
+  "eyebrow": "Guide · Refunds",
+  "intro": "The tracking page has not moved for a week, the seller is not replying and the parcel is nowhere. Under the law in the UK, US and EU the seller is generally responsible for getting the goods to you, and you have routes to a refund. This guide sets out the delivery deadlines, the steps to take in order, and when to involve your card provider. Position as of December 2026. General information, not legal advice.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1449247666642-264389f5f5b1",
+    "alt": "Person holding a cardboard parcel box on a table",
+    "credit": "Bench Accounting",
+    "creditUrl": "https://unsplash.com/@benchaccounting"
+  },
+  "keywords": [
+    "online order not delivered",
+    "parcel never arrived refund",
+    "item not received online",
+    "seller says delivered but not received",
+    "consumer rights act delivery 30 days",
+    "ftc mail order rule 30 days",
+    "non delivery refund eu",
+    "order not arrived what to do",
+    "late delivery refund rights",
+    "missing parcel who is responsible"
+  ],
+  "cardText": "Delivery deadlines and refund rights when an online order does not arrive, in the UK, US and EU, plus the steps to take.",
+  "sections": [
+    {
+      "h2": "Who is responsible when a parcel goes missing?",
+      "html": "<p>In general, the <strong>seller</strong> is responsible for delivering what you bought, not you and not the courier you never chose. In the UK, section 28 of the Consumer Rights Act 2015 requires a trader to deliver the goods, and under section 29 the goods stay at the trader's risk until the goods come into your physical possession (or a carrier you chose yourself has them). Your Europe says the same for the EU: the trader is responsible for delivery, and if it cannot prove delivery it must send an identical item or refund you. So a seller who says \"the courier lost it, contact them\" is usually passing the buck.</p><p>Marketplaces add a layer. If you bought from a third-party seller, check the marketplace's own buyer-protection process as well, which often has short claim windows. For background on your wider rights, see our guide to <a href=\"/consumer-rights/\">consumer rights</a>.</p>"
+    },
+    {
+      "h2": "Delivery deadlines: UK, US and EU",
+      "html": "<ul><li><strong>UK:</strong> unless a delivery time was agreed, the trader must deliver without undue delay and no later than <strong>30 days</strong> after the contract is made (Consumer Rights Act 2015, section 28).</li><li><strong>US:</strong> the FTC's Mail, Internet, or Telephone Order Merchandise Rule requires a seller to ship within the time it advertised or, if it gave none, to have a reasonable basis to ship within <strong>30 days</strong> of receiving your properly completed order (50 days if you applied for credit to pay). If the seller cannot ship on time it must tell you, and offer you the choice of agreeing to a delay or cancelling for a prompt refund.</li><li><strong>EU:</strong> unless otherwise agreed, goods should be delivered within <strong>30 days</strong> (Your Europe, shipping and delivery).</li></ul><p>These are the default rules. If the seller promised a specific date, that date counts, and national laws can add protection, especially in EU member states.</p>"
+    },
+    {
+      "h2": "Step by step: what to do if your order has not arrived",
+      "html": "<ol><li><strong>Check the basics.</strong> Look at tracking, the delivery address on your order, any \"safe place\" or neighbour notes, and your email for a notice from the carrier.</li><li><strong>Contact the seller in writing.</strong> Give the order number, date, what you ordered and what you want: delivery by a specific date or a refund. Keep copies. Email is better than a phone call because it leaves a record.</li><li><strong>Set a reasonable final deadline.</strong> In the UK and EU, if the delivery date was not essential, you can set the trader a reasonable extra deadline. If it still fails to deliver, you can end the contract and ask for your money back. No extra deadline is needed if the trader refuses to deliver or if you told it before ordering that delivery by a date was essential (for example, a wedding gift).</li><li><strong>Ask for a refund in the same payment method</strong> if you cancel. In the UK the trader must repay without undue delay; in the US the FTC rule sets refund timing for cancelled orders that did not ship on time, and refunds must be in money rather than store credit.</li><li><strong>Escalate</strong> if the seller does not answer: use the marketplace claim, your card provider, or a complaint to a consumer body (see below).</li></ol>"
+    },
+    {
+      "h2": "Can I get my money back through my bank or card?",
+      "html": "<p>Yes, often. If the seller will not help, your card issuer may refund you. In the UK, paying by credit card gives you a claim against the card company for goods costing over £100 and up to £30,000 under section 75 of the Consumer Credit Act 1974, and a chargeback scheme may apply to debit cards and smaller sums. In the US, a credit card dispute under the Fair Credit Billing Act is available for goods not delivered. Each has time limits, so act quickly. Our guide to <a href=\"/chargebacks/\">chargebacks, Section 75 and card disputes</a> explains the differences and how to raise one.</p><p>If you paid by bank transfer to a seller who appears not to exist, treat it as a possible scam and read <a href=\"/online-scams/\">how to deal with online scams</a> and <a href=\"/blog/fake-online-shops/\">how to spot a fake online shop</a>. Report it to Report Fraud (UK), the FTC (US) or the relevant national authority.</p>"
+    },
+    {
+      "h2": "Where to complain if the seller does not respond",
+      "html": "<p>Use the official channel for your country. In the UK, Citizens Advice gives consumer advice and can pass cases to Trading Standards; in the US, file a report at ReportFraud.ftc.gov, which the FTC uses to spot patterns; in the EU, the European Consumer Centres Network helps with cross-border purchases, and you can use the EU's consumer dispute tools where available. They may not resolve your individual case, but your report helps enforcement. If you want a template, see <a href=\"/complaints/\">how to complain effectively</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does a seller have to deliver an online order?",
+      "a": "Unless a date was agreed, the default is 30 days in the UK (Consumer Rights Act 2015, section 28) and the EU, and 30 days in the US under the FTC Mail, Internet, or Telephone Order Merchandise Rule when no time was advertised, as of December 2026."
+    },
+    {
+      "q": "The tracking says delivered but I never received it. Who pays?",
+      "a": "The seller is generally responsible for delivery. Tell the seller in writing straight away, check with neighbours, and ask for a replacement or refund. If it refuses, use the marketplace claim or card dispute."
+    },
+    {
+      "q": "Can I cancel an order that is late?",
+      "a": "Often yes. In the UK and EU you can set a reasonable extra deadline and cancel if it is missed, or cancel straight away if delivery on time was essential. In the US, the FTC rule gives you the right to cancel when a seller cannot ship on time."
+    },
+    {
+      "q": "Is the courier or the seller responsible for a lost parcel?",
+      "a": "For a courier the seller chose, the seller is responsible to you as the buyer. Whether it can claim from the courier is its own matter."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consumer Rights Act 2015, section 28: delivery of goods (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/28"
+    },
+    {
+      "title": "FTC: Business guide to the Mail, Internet, or Telephone Order Merchandise Rule",
+      "url": "https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule"
+    },
+    {
+      "title": "Your Europe: Shipping and delivery",
+      "url": "https://europa.eu/youreurope/citizens/consumers/shopping/shipping-delivery/index_en.htm"
+    },
+    {
+      "title": "Consumer Credit Act 1974, section 75 (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75"
+    }
+  ],
+  "related": [
+    "refunds-and-returns",
+    "chargebacks",
+    "blog/fake-online-shops"
+  ]
+}
