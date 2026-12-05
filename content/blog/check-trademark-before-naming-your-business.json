@@ -1,0 +1,81 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "slug": "blog/check-trademark-before-naming-your-business",
+  "type": "post",
+  "title": "Check a Trademark Before Naming Your Business: UK, US, EU",
+  "description": "How to check a trademark before choosing a business name: free UKIPO, USPTO and EUIPO search tools, what to look for, and why a clear search is no guarantee.",
+  "h1": "How to check a trademark before you name your business or shop",
+  "eyebrow": "Guide · Trademarks",
+  "intro": "A great name, a registered domain and a logo already printed on your packaging: then a letter arrives saying someone else owns the mark. Rebranding after launch is costly, and checking first is free. This guide walks through the official trademark databases in the UK, US and EU, what to search for, and what a clean result does and does not tell you. Position as of December 2026. General information, not legal advice.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Storefront_-_panoramio.jpg/1920px-Storefront_-_panoramio.jpg",
+    "alt": "A shopfront with a painted name above an orange-framed window, in a heavily stylised photo",
+    "credit": "agracier / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Storefront_-_panoramio.jpg"
+  },
+  "keywords": [
+    "check trademark before naming business",
+    "trademark search free",
+    "how to search for a trademark",
+    "is my business name trademarked",
+    "uk trade mark search ipo",
+    "uspto trademark search",
+    "tmview search",
+    "trademark clearance search",
+    "business name trademark check uk",
+    "euipo trade mark search"
+  ],
+  "cardText": "Free official trademark searches in the UK, US and EU, what to look for, and why a clear result is not a guarantee.",
+  "sections": [
+    {
+      "h2": "Why check a trademark before you pick a name?",
+      "html": "<p>A trademark protects the sign that identifies your goods or services, so customers know who they are buying from. If another business already holds rights in a similar name for similar goods or services, they may be able to object to your use, and you could face a demand letter, a takedown on a marketplace, or a forced rebrand. Registering a company name or a domain does not by itself give you trademark rights, and it does not stop someone else's earlier trademark from applying. Our <a href=\"/trademarks/\">trademarks guide</a> explains what a trademark covers; this post is the practical search step.</p>"
+    },
+    {
+      "h2": "UK: how to search the trade mark register",
+      "html": "<p>The UK Intellectual Property Office (UKIPO) offers free searches through GOV.UK. You can look up a mark by number, by owner, by keyword, phrase or image to find similar marks, and by flag, emblem or hallmark through the WIPO Article 6ter database (GOV.UK, \"Search for a trade mark\").</p><ul><li>Search your exact name, then variations: different spellings, plurals, and how it sounds when said aloud.</li><li>If you find a similar mark, look up who owns it and which goods and services it covers.</li><li>Check the trade marks journal. GOV.UK points out that it lists applications accepted in the last week, so a pending application may not yet appear in the register.</li></ul><p>GOV.UK also suggests checking existing trade marks alongside the company-name rules and the Companies House name availability check when you set up a limited company.</p>"
+    },
+    {
+      "h2": "US: using the USPTO Trademark Search system",
+      "html": "<p>The USPTO's tool is called the Trademark Search system. For a comprehensive clearance search the USPTO says to check, at a minimum, its database and the Trademark Official Gazette (TMOG), the weekly publication of marks given preliminary approval. It also recommends searching state trademark and business registries and searching the internet for common-law use, meaning businesses using a similar mark for related goods or services without a federal registration (USPTO, \"Comprehensive clearance search for similar trademarks\").</p><p>That last point matters: in the US, unregistered use can still create rights, so a name that is absent from the federal database is not automatically free. Check marketplaces, social profiles and domain names too.</p>"
+    },
+    {
+      "h2": "EU: TMview and eSearch plus",
+      "html": "<p>The EU Intellectual Property Office (EUIPO) says pre-filing searches are an important step to limit possible conflicts, because the most frequent challenges to applications come from earlier registered trade marks. Its free tools include TMview, which covers applications and registrations from all EU national offices, the EUIPO and many offices outside the EU, and eSearch plus, which can filter by status, Nice class and type of mark and can search by image (EUIPO).</p><p>If you sell in several EU countries, search at EU level and in the national registers that matter to you. Remember that national and EU rights are separate.</p>"
+    },
+    {
+      "h2": "What to look for in your results",
+      "html": "<p>Trademark conflicts are about <strong>similar marks for related goods or services</strong>, not only identical names. As you read results, ask:</p><ul><li>Is the name identical, or close in spelling, sound or meaning?</li><li>Is it registered or applied for in your product category, or a closely related one? Goods and services are grouped into Nice classes, but similarity can cross classes.</li><li>Does it cover the countries where you plan to sell?</li><li>Is the earlier mark live, or has it lapsed or been refused?</li><li>Is the owner actively using it? Search the web and marketplaces for real-world use.</li></ul><p>Write down what you searched, the date and the results. If you later face a dispute, a record of a careful search helps show you acted in good faith.</p>"
+    },
+    {
+      "h2": "A clean search is not a guarantee",
+      "html": "<p>The EUIPO states plainly that a search does not rule out risks but minimises them, and your mark could be challenged even if no results were returned. Only a final decision in opposition or cancellation proceedings can establish that marks conflict. The same principle applies elsewhere: databases miss pending filings, unregistered rights and similar-sounding names.</p><p>If the name is central to your business, or you get hits that worry you, speak to a qualified trade mark attorney or solicitor before you invest in branding. When you are ready to file, see <a href=\"/trademarks/\">where to file</a>, and cover the rest of your launch with the <a href=\"/online-business-legal-checklist/\">online business legal checklist</a>. If you sell through platforms, <a href=\"/selling-on-marketplaces/\">selling on marketplaces</a> explains how brand complaints are handled, and <a href=\"/copyright-and-takedowns/\">copyright and takedowns</a> covers the related rules for creative content.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a trademark search free?",
+      "a": "Yes. The UKIPO search on GOV.UK, the USPTO Trademark Search system, and the EUIPO's TMview and eSearch plus are all free to use, as of December 2026. Paid watching or clearance services are optional extras."
+    },
+    {
+      "q": "If my company name is available at Companies House, can I use it as a brand?",
+      "a": "Not necessarily. Companies House name checks do not look at trademarks, so a name can be available as a company name and still infringe someone's earlier trademark. GOV.UK suggests checking both."
+    },
+    {
+      "q": "Can I use a name that is not registered as a trademark?",
+      "a": "Often yes, but someone using a similar name first may still have rights, especially in the US where unregistered (common-law) use counts. Check the registers, the web and marketplaces before you commit."
+    },
+    {
+      "q": "Does a UK trademark protect me in the US or EU?",
+      "a": "No. Trademark rights are territorial, so a UK registration covers the UK. You need separate protection, directly or through the international Madrid system, in the US and EU."
+    }
+  ],
+  "related": ["trademarks", "online-business-legal-checklist", "blog/fake-online-shops"],
+  "sources": [
+    {"title": "Search for a trade mark (GOV.UK, UK Intellectual Property Office)", "url": "https://www.gov.uk/search-for-trademark"},
+    {"title": "Trademark search (USPTO)", "url": "https://www.uspto.gov/trademarks/search"},
+    {"title": "Comprehensive clearance search for similar trademarks (USPTO)", "url": "https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks"},
+    {"title": "FAQ: EUTM - Search availability (EUIPO)", "url": "https://www.euipo.europa.eu/en/help-centre/tm/faq-search-availability"}
+  ]
+}
