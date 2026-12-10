@@ -1,0 +1,93 @@
+{
+  "title": "Website Cookie Consent Rules: UK, EU and US Guide",
+  "description": "Do you need a cookie banner? How UK rules changed after the Data (Use and Access) Act 2025, how the EU and US differ, and what small sites should check.",
+  "h1": "Website cookie consent rules: do you need a banner in the UK, EU and US?",
+  "eyebrow": "Guide · Website legal pages",
+  "intro": "Whether a small site needs a cookie banner depends on what its cookies do and where its visitors live. UK law changed in 2026 and the ICO published final guidance in April 2026, creating a narrow new exception for some analytics. The EU rules are stricter and US rules work differently. This guide explains the basics. General information, not legal advice. Position as of December 2026.",
+  "cardText": "When you need cookie consent in the UK, EU and US, and what changed in the UK in 2026.",
+  "keywords": [
+    "cookie consent rules uk",
+    "do i need a cookie banner",
+    "cookie banner law eu",
+    "cookie consent small business",
+    "data use and access act cookies",
+    "ico cookie guidance 2026",
+    "analytics cookies consent uk",
+    "pecr cookies",
+    "cookie law us california",
+    "strictly necessary cookies"
+  ],
+  "sections": [
+    {
+      "h2": "UK: consent is the default, with exceptions",
+      "html": "<p>In the UK, the Privacy and Electronic Communications Regulations (PECR) restrict storing or accessing information on someone's device, which covers cookies, tracking pixels, local storage, device fingerprinting and scripts and tags. The ICO's storage and access technologies guidance (final version April 2026) explains how the rules work. The general rule is that you need consent unless an exception applies.</p><p>The Data (Use and Access) Act 2025 changed PECR, and these changes took effect from 5 February 2026. The ICO guidance describes five exceptions: communication, strictly necessary, statistical purposes, appearance or functionality, and emergency assistance.</p>"
+    },
+    {
+      "h2": "The new statistical-purposes exception",
+      "html": "<p>The statistical exception lets you collect <strong>aggregate statistics on how your service is used</strong>, so you can improve it, without consent. The ICO attaches conditions. You must:</p><ul><li>give clear and comprehensive information about the purpose;</li><li>offer a simple, free way to object;</li><li>not track or profile individual visitors or use the data for advertising;</li><li>share data with third parties only to help you improve your service, and keep individual-level data no longer than needed.</li></ul><p>If you do not offer a way to object, or if the same tool also serves another purpose such as advertising, the exception does not apply and you need consent. If a visitor objects, you must stop; browser settings alone do not count as an objection. Check your analytics provider's configuration before relying on this.</p>"
+    },
+    {
+      "h2": "EU: consent is stricter",
+      "html": "<p>Under the EU's ePrivacy Directive (Article 5(3)), storing or accessing information on a user's device generally needs consent, with exceptions for what is strictly necessary to provide a service the user requested or for transmitting a communication. The UK's new statistical exception does not mean EU visitors are treated the same, so a site with EU visitors should check the rules of the relevant country and its data protection authority.</p><p>Where cookies involve personal data, the GDPR also applies, including information duties and the requirements for valid consent.</p>"
+    },
+    {
+      "h2": "US: no single cookie-consent law",
+      "html": "<p>There is no general federal law requiring a cookie banner. Instead, state privacy laws apply to businesses over certain thresholds. California's CCPA, for example, gives residents rights over how their personal information is sold or shared, and the California Attorney General's site explains these rights. The requirements vary by state, so check the states where your customers live.</p>"
+    },
+    {
+      "h2": "A practical checklist for small sites",
+      "html": "<ul><li>List every cookie and script your site uses and what each does.</li><li>Separate the strictly necessary from analytics, marketing and social embeds.</li><li>If you rely on an exception, make sure the conditions are met and the tool is used for that purpose only.</li><li>If you need consent, make accepting and rejecting equally easy and do not set non-essential cookies before consent.</li><li>Keep your privacy and cookie information accurate. Our guide to <a href=\"/website-terms-and-privacy/\">website terms and privacy policies</a> covers what to include, and a [[link:cj4544498-website-terms|website terms and privacy policy template]] can give you a starting draft (a template, not legal advice).</li><li>Review the list whenever you add a plugin or ad network. See also our <a href=\"/online-business-legal-checklist/\">online business legal checklist</a>.</li></ul>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a cookie banner for Google Analytics in the UK?",
+      "a": "It depends on how it is set up. The statistical-purposes exception is narrow: the data must be used only for aggregate statistics, with clear information and a free way to object. If the tool serves other purposes, such as advertising, you need consent. Check the ICO's guidance and your provider's settings."
+    },
+    {
+      "q": "Are strictly necessary cookies exempt from consent?",
+      "a": "Yes, in the UK and EU, where storage is essential to provide the service the user requested, for example keeping items in a basket. Advertising never qualifies."
+    },
+    {
+      "q": "Does a US website need a cookie banner?",
+      "a": "There is no general federal requirement. State privacy laws such as California's can apply depending on your size and data practices, and visitors from the UK or EU bring those rules into play."
+    },
+    {
+      "q": "When did the UK cookie rules change?",
+      "a": "The Data (Use and Access) Act 2025 changes to PECR took effect from 5 February 2026, and the ICO published its final guidance in April 2026."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ICO: Guidance on the use of storage and access technologies",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/about-this-guidance/"
+    },
+    {
+      "title": "ICO: What are the exceptions?",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/"
+    },
+    {
+      "title": "EU ePrivacy Directive 2002/58/EC, Article 5 (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/eli/dir/2002/58/art_5/oj"
+    },
+    {
+      "title": "California Attorney General: California Consumer Privacy Act (CCPA)",
+      "url": "https://oag.ca.gov/privacy/ccpa"
+    }
+  ],
+  "updated": "2026-12-10",
+  "date": "2026-12-10",
+  "slug": "blog/website-cookie-consent-rules-uk-eu-us",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1595666944516-bbb485958fb5",
+    "alt": "Black and white sign reading privacy please",
+    "credit": "Jason Dent",
+    "creditUrl": "https://unsplash.com/@jdent"
+  },
+  "related": [
+    "website-terms-and-privacy",
+    "online-business-legal-checklist",
+    "blog/subject-access-request-online-companies"
+  ]
+}
