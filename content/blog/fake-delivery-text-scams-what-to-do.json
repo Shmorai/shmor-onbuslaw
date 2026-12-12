@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-12",
+  "date": "2026-12-12",
+  "slug": "blog/fake-delivery-text-scams-what-to-do",
+  "type": "post",
+  "title": "Fake Parcel Delivery Texts: Spot, Report, Recover",
+  "description": "Fake missed-parcel texts and emails surge before Christmas. How to spot a delivery scam, report it in the UK and US, and what to do if you clicked or paid.",
+  "h1": "Fake parcel delivery texts: how to spot them, report them and recover",
+  "eyebrow": "Guide · Scams",
+  "intro": "Around Christmas, almost everyone is waiting on a parcel, which is why \"we missed your delivery\" messages work so well for scammers. The message is fake, the link leads to a look-alike page, and the aim is to collect your card details, login or personal data. This guide covers the warning signs, the safest way to check a real parcel, how to report the message in the UK and US, and what to do if you have already clicked or paid. Written as of December 2026; general information, not legal advice.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1920px-Smartphone_display_screen.jpg",
+    "alt": "Close-up of a smartphone lock screen showing the time",
+    "credit": "Skitterphoto / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg"
+  },
+  "keywords": [
+    "fake delivery text scam",
+    "missed parcel text scam",
+    "delivery scam text uk",
+    "fake parcel delivery message",
+    "package delivery scam text",
+    "how to report scam text 7726",
+    "redelivery fee scam",
+    "fake shipping notification scam",
+    "parcel scam christmas",
+    "clicked on scam text what to do"
+  ],
+  "cardText": "How to spot fake missed-delivery texts, check a real parcel safely, report the message and what to do if you clicked.",
+  "sections": [
+    {
+      "h2": "How the fake delivery text scam works",
+      "html": "<p>The message says you missed a delivery, need to update your address or must pay a small fee. The FTC describes the same pattern in the US: scammers send fake delivery emails and texts to steal personal information, often with a link to a look-alike site that captures whatever you type in, or that can install malware to steal usernames and passwords. Some add urgency, such as a warning that the package will be returned if you do not respond straight away.</p><p>Scammers do not need to know what you ordered. During a busy shopping season most people really do have something in transit, so a vague message can feel plausible. It is the same trick as a <a href=\"/blog/fake-online-shops/\">fake online shop</a>: borrow trust from something you expect.</p>"
+    },
+    {
+      "h2": "Warning signs of a delivery scam message",
+      "html": "<ul><li><strong>It arrives out of the blue</strong> and does not name the retailer or what you ordered.</li><li><strong>It asks you to click a link</strong> to rearrange delivery, confirm an address or pay a fee.</li><li><strong>It creates pressure</strong>: a deadline, a threat to return the parcel, or a request to act now.</li><li><strong>It asks for card details, a login or a one-time passcode</strong> for something as small as a redelivery charge.</li><li><strong>The sender or link does not match the courier</strong>. Check the address of the page, not just the words on it.</li></ul><p>No single sign proves a message is fake, and a real courier can text you. That is why the safest habit is not to judge the message but to ignore its link entirely.</p>"
+    },
+    {
+      "h2": "How to check a real parcel safely",
+      "html": "<p>The FTC's advice is simple: do not click links in unexpected delivery messages. If a message might be genuine, contact the shipper using a phone number or website you know is real, not the details in the message. If it could relate to a recent order, check the shipping status on the retailer's own site or in your account there.</p><p>In practice, open the retailer's app or type the website address yourself, find the order and look at the tracking. If you cannot see an order that matches, there is probably nothing to chase. For orders that really are late, see our guide to <a href=\"/blog/online-order-never-arrived/\">what to do when an online order never arrives</a>.</p>"
+    },
+    {
+      "h2": "How to report a scam text or email (UK and US)",
+      "html": "<p><strong>UK.</strong> The National Cyber Security Centre (NCSC) says to forward the scam text to <strong>7726</strong>, which most UK phone providers support for free, so your provider can investigate the sender and block it if the message is malicious. Note the sender's number first. If 7726 does not work, contact your phone provider. If you lost money or were hacked, report it at reportfraud.police.uk or on 0300 123 2040 (England, Wales and Northern Ireland), or call Police Scotland on 101. Our guide to <a href=\"/blog/report-fraud-uk/\">Report Fraud</a> explains what happens next.</p><p><strong>US.</strong> The FTC directs people to ReportFraud.ftc.gov and also mentions forwarding spam texts to 7726 (SPAM), which helps carriers block similar messages.</p><p>Reporting costs nothing and helps providers and regulators spot a campaign early. If you are in the EU, report to your national police or consumer authority; the exact route depends on your country.</p>"
+    },
+    {
+      "h2": "What to do if you clicked the link or paid",
+      "html": "<ol><li><strong>Stop and do not enter anything else.</strong> Close the page.</li><li><strong>If you entered card details, contact your bank or card issuer straight away</strong> using the number on the card, tell them it is a scam and ask about blocking the card and disputing payments. See our guide to <a href=\"/chargebacks/\">chargebacks</a> for how disputes work.</li><li><strong>Change passwords</strong> for any account whose login you typed in, starting with email, and turn on two-step verification. A password manager such as [[link:cj5324242-home|NordPass]] can create and store a different strong password for each account.</li><li><strong>Watch for follow-up scams.</strong> Anyone who has your details may use them for impersonation; see <a href=\"/identity-theft/\">identity theft</a> for the first 24 hours.</li><li><strong>Report it</strong> as above.</li></ol><p>Do not feel embarrassed: these messages are designed to be convincing, and reporting quickly is the part that helps most. For more patterns to recognise, see our overview of <a href=\"/online-scams/\">online scams</a>.</p><p class=\"note\"><strong>General information, not legal advice.</strong> OnBusLaw is not a law firm. Rules and reporting routes change, so check the official sources below.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do real couriers charge a fee by text to redeliver a parcel?",
+      "a": "Some genuine messages do exist, so do not rely on the wording alone. Never use the link in an unexpected message to pay. Contact the courier or retailer through a website or number you know is real, as the FTC advises, and check your order status there."
+    },
+    {
+      "q": "What number do I forward scam texts to?",
+      "a": "7726 (spells SPAM). The NCSC says most UK providers support it for free, and the FTC also mentions it for US users. If it does not work, ask your phone provider how to report."
+    },
+    {
+      "q": "Is it safe to reply STOP to a scam text?",
+      "a": "It is safer not to reply at all. Forward the message to 7726, then delete it and block the sender."
+    },
+    {
+      "q": "I clicked the link but entered nothing. Am I at risk?",
+      "a": "Possibly, because some look-alike sites can try to install malware, as the FTC warns. Close the page, run a security scan on your device and keep an eye on your accounts. If you entered any details, follow the steps above."
+    }
+  ],
+  "related": [
+    "online-scams",
+    "blog/online-order-never-arrived",
+    "blog/fake-online-shops"
+  ],
+  "sources": [
+    {
+      "title": "Report a scam text message (NCSC)",
+      "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message"
+    },
+    {
+      "title": "Phishing: how to deal with suspicious messages (NCSC)",
+      "url": "https://www.ncsc.gov.uk/collection/phishing-scams"
+    },
+    {
+      "title": "Fake shipping notification emails and text messages: what you need to know this holiday season (FTC)",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/fake-shipping-notification-emails-text-messages-what-you-need-know-holiday-season"
+    },
+    {
+      "title": "Report Fraud (FTC)",
+      "url": "https://reportfraud.ftc.gov/"
+    }
+  ]
+}
